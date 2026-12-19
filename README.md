@@ -68,12 +68,14 @@ Göstəriciləri yenidən yaratmaq üçün layihənin kökündən `python python
 - [Aylıq gəlir və qaytarılma itkisi](images/monthly_revenue_vs_returns.png)
 - [Qaytarılma səbəblərinin bölgüsü](images/return_reasons_breakdown.png)
 
-## Biznes Tövsiyələri
+## Tövsiyələr
 
-1. Qaytarılma faizi yüksək olan kateqoriya və brendləri filial səviyyəsində izləyin; 15%-dən yuxarı göstəriciləri araşdırma üçün xəbərdarlıq həddi kimi istifadə edin.
-2. “Zavod qüsuru” və “çatdırılma zamanı zədələnmə” hallarını məhsul və təchizatçı üzrə araşdırın; qəbul yoxlamasını və daşınma qablaşdırmasını gücləndirin.
-3. “Yanlış model” və “müştərinin fikrini dəyişməsi” səbəblərini azaltmaq üçün məhsul xüsusiyyətlərini, uyğunluq məlumatlarını və satış zamanı məsləhət prosesini təkmilləşdirin.
-4. Taksitli satışların qaytarılma göstəricisini digər ödəniş üsulları ilə müqayisə edin, lakin qərar verməzdən əvvəl real əməliyyat məlumatları və kifayət qədər nümunə həcmi ilə təsdiqləyin.
-5. Aylıq qaytarılma itkisini və xalis gəliri izləyən idarəetmə paneli yaradın; artan göstəricilər üçün məsul filial və məhsul komandalarına araşdırma tapşırın.
+1. Qaytarılma faizi 15%-dən yuxarı olan kateqoriya və brendləri filiallar üzrə ayrıca izləmək lazımdır.
+2. "Zavod qüsuru" və "çatdırılma zamanı zədələnmə" ilə qayıdan malları təchizatçı üzrə yoxlayıb qəbulda nəzarəti və qablaşdırmanı gücləndirmək olar.
+3. "Yanlış model" və "fikrini dəyişmə" səbəblərini azaltmaq üçün satış zamanı müştəriyə uyğunluq və xüsusiyyətlər haqqında daha aydın məlumat verilməlidir.
+4. Taksitlə alınan malların qaytarılma faizini digər ödəniş növləri ilə müqayisə etmək olar, amma yekun qərar üçün real və daha çox data lazımdır.
+5. Hər ay qaytarılmalardan yaranan itkini və xalis gəliri izləyən sadə dashboard saxlamaq artımları vaxtında görməyə kömək edər.
+
+Qeyd: Layihədəki rəqəmlər nümayiş üçün yaradılmış sintetik datadır, real satış nəticələri deyil.
 
 > **Qeyd:** Layihədəki bütün rəqəmlər nümayiş məqsədli sintetik məlumatdan əldə olunub və real satış performansı kimi şərh edilməməlidir.
